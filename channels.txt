@@ -1,0 +1,23 @@
+# كل سطر = صوت واحد بالشكل:  الاسم|الرابط
+# الأسطر اللي تبدي بـ # ملاحظات، التطبيق يتجاهلها
+
+Fox Fm 1|http://foxfm.xyz/1
+Fox Fm 2|http://foxfm.xyz/2
+Fox Fm 3|http://foxfm.xyz/3
+Fox Fm 4|http://foxfm.xyz/4
+Fox Fm 5|http://foxfm.xyz/5
+Fox Fm 6|http://foxfm.xyz/6
+Fox Fm 7|http://foxfm.xyz/7
+Fox Fm 8|http://foxfm.xyz/8
+Fox Fm 9|http://foxfm.xyz/9
+Bn1|http://anisfm.ddns.net
+Bn2|http://anisfm.pp.ua/Mx2
+Bn3|http://anisfm.pp.ua/MxFR
+Bn4|http://anisfm4.ddns.net
+Bn5|http://anisfm5.ddns.net
+BnM|http://anisfm.pp.ua/Mx1
+Bn11|http://anisfm.pp.ua/1
+Bn22|http://anisfm.pp.ua/2
+Bn33|http://anisfm.pp.ua/3
+Bn44|http://anisfm.pp.ua/4
+Bn55|http://anisfm.pp.ua/5
